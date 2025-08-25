@@ -24,10 +24,19 @@ footer {
     }
 
     .footer-logo{
-        .titletext{
-            font-size: size(30);
+        h6{
+            font-size: 18px;
             font-weight: 500;
+            padding: 15px 0;
+            position: relative;
             color: #000;
+        }
+        pre {
+            color: #000;
+            font-size: 1rem;
+            font-weight: 500;
+            line-height: 1.6;
+            font-family: "Inter", sans-serif;
         }
         .contmob{
             span{

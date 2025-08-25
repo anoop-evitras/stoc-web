@@ -2,8 +2,8 @@
     <section class="asset-banner ">
 
         <div class="item">
-            <span class="bg-img" style="background-image:url('assets/images/church/banner.jpg');">
-                <video autoplay muted loop playsinline poster="assets/images/church/banner.jpg">
+            <span class="bg-img" style="background-image:url('assets/images/church-banner.png');">
+                <video autoplay muted loop playsinline poster="assets/images/church-banner.png">
                     <source src="assets/images/church-banner.mp4" type="video/mp4">
                 </video>
             </span>

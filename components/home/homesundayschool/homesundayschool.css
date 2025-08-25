@@ -11,14 +11,14 @@
   position: relative;
 }
 .sunday-boxes .img-box {
-  height: 200px;
+  height: 250px;
   overflow: hidden;
 }
 .sunday-boxes .img-box img {
   height: 100%;
-  width: 100%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  /* width: 100%; */
+  /* -o-object-fit: cover;
+     object-fit: cover; */
   -webkit-transition: 0.8s cubic-bezier(0.5, 0, 0, 1);
   transition: 0.8s cubic-bezier(0.5, 0, 0, 1);
 }

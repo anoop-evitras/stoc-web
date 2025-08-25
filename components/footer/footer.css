@@ -19,10 +19,19 @@ footer .topstrip {
     padding: 3.125rem 0 1.875rem;
   }
 }
-footer .footer-logo .titletext {
-  font-size: 1.875rem;
+footer .footer-logo h6{
+  font-size: 18px;
   font-weight: 500;
+  padding: 15px 0;
+  position: relative;
   color: #000;
+}
+footer .footer-logo pre {
+  color: #000;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.6;
+  font-family: "Inter", sans-serif;
 }
 footer .footer-logo .contmob span {
   font-size: 1.125rem;

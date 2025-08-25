@@ -1,5 +1,6 @@
 .homegallery {
   background-color: #F9F7F5;
+  background-image: url(../../../assets/images/church/bg-church.png);
 }
 .homegallery .gallerywraper {
   padding-top: 3.75rem;
@@ -10,24 +11,195 @@
   }
 }
 .homegallery .gallerywraper .gal-box figure {
-  overflow: hidden;
+    overflow: hidden;
+}
+.homegallery .gallerywraper .gal-box figure:hover {
+    outline: 1;
+    box-shadow: 0 0 .6rem 0 rgba(0, 0, 0, .5);
 }
 @media screen and (max-width: 991.98px) {
-  .homegallery .gallerywraper .gal-box figure {
-    max-height: 450px;
-  }
+    .homegallery .gallerywraper .gal-box figure {
+        max-height: 450px;
+    }
 }
-.homegallery .gallerywraper .gal-box figure img {
-  -webkit-transition: 0.8s cubic-bezier(0.5, 0, 0, 1);
-  transition: 0.8s cubic-bezier(0.5, 0, 0, 1);
-  height: 100%;
-  width: 100%;
-  -o-object-fit: cover;
-     object-fit: cover;
-  -o-object-position: center;
-     object-position: center;
+.homegallery .gallerywraper .gal-box figure img, .homegallery .gallerywraper .gal-box figure video{
+    -webkit-transition: 0.8s cubic-bezier(0.5, 0, 0, 1);
+    transition: 0.8s cubic-bezier(0.5, 0, 0, 1);
+    height: 100%;
+    width: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+    -o-object-position: center;
+    object-position: center;
 }
 .homegallery .gallerywraper .gal-box:hover img {
-  -webkit-transform: scale(1.05);
-          transform: scale(1.05);
+    -webkit-transform: scale(1.05);
+    transform: scale(1.05);
 }
+
+.video-container {
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    background: black;
+    transition: transform 0.3s ease;
+    min-height: 50%;
+}
+/* @media screen and (max-width: 768.98px) {
+    .video-container{
+    }
+}
+    @media screen and (min-width: 768.98px) {
+        .video-container{
+        height: 287px;
+    }
+} */
+
+
+.video-container:hover {
+    transform: translateY(-2px);
+}
+.video-container video {
+    width: 100%;
+    height: auto;
+    max-height: 70vh;
+    object-fit: cover;
+    display: block;
+}
+
+.overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.3);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .video-container:hover .overlay,
+        .video-container.paused .overlay {
+            opacity: 1;
+        }
+
+        .play-pause-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            max-width: 80px;
+    max-height: 80px;
+    min-width: 50px;
+    min-height: 50px;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        .video-container:hover .play-pause-btn,
+        .video-container.paused .play-pause-btn {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+        .play-pause-btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+
+        .play-pause-btn:active {
+            transform: translate(-50%, -50%) scale(0.95);
+        }
+
+        /* Play Icon */
+        .play-icon {
+            width: 0;
+            height: 0;
+            border-left: 20px solid white;
+            border-top: 12px solid transparent;
+            border-bottom: 12px solid transparent;
+            margin-left: 4px;
+        }
+
+        /* Pause Icon */
+        .pause-icon {
+            display: flex;
+            gap: 4px;
+        }
+
+        .pause-bar {
+            width: 6px;
+            height: 24px;
+            background: white;
+            border-radius: 2px;
+        }
+
+        .corner-controls {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .video-container:hover .corner-controls,
+        .video-container.paused .corner-controls {
+            opacity: 1;
+        }
+
+        .corner-btn {
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .corner-btn:hover {
+            background: rgba(0, 0, 0, 0.7);
+            transform: scale(1.1);
+        }
+
+        .video-info {
+            position: absolute;
+            bottom: 1.5rem;
+            left: 1.5rem;
+            color: white;
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.3s ease;
+        }
+
+        .video-container:hover .video-info,
+        .video-container.paused .video-info {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .video-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .video-description {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.8);
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+        }

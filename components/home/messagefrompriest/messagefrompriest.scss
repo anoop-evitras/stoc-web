@@ -28,7 +28,7 @@
 		height: 100%;
 		.img-box {
 			margin-bottom: size(25);
-			    overflow: hidden;
+			overflow: hidden;
 			max-height: 368px;
 			height: 270px;
 			img {
@@ -39,11 +39,15 @@
 				width: 100%;
 			}
 		}
-
+		
 		p {
 			font-size: size(16);
 			color: #666B68;
 			font-weight: 300;
+		}
+
+		&:hover {
+			box-shadow: 0 6px 18px 0 rgb(4 4 4 / 47%);
 		}
 	}
 	.namebox{

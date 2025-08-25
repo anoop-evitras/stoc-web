@@ -4,7 +4,7 @@
 
             <div class="col-lg-7 left">
                 <div class="uptop pb-4">
-                    <h2>More Upcoming Events</h2>
+                    <h2>Upcoming Events</h2>
 
                     <span class="more-link d-none d-md-flex">
                         <a href="#" class="link"><span>All Events </span><img src="assets/images/church/readmore.svg"

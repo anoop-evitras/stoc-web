@@ -5,15 +5,23 @@
         <div class="row topstrip">
             <div class="col-lg-5">
                 <div class="footer-logo ">
-                    <div class="titletext mb-lg-5 mb-4 ">Reach Out</div>
+                    <h6>Get In Touch</h6>
+                    <!-- <div class="titletext mb-lg-5 mb-4 ">Reach Out</div> -->
+                     <pre>Malankara Orthodox Syrian Church in UAE
+St. Thomas Orthodox Cathedral, Dubai
+Affiliated to Delhi Diocese</pre>
                     <div class="mb-4 contmob">
-                        <span>Customer Care</span>
-                        <a href="tel:+91 9048528552">+91 9048528552</a>
+                        <span>Address</span>
+                        <a href="#">P.O Box 2563</a>
+                    </div>
+                    <div class="mb-4 contmob">
+                        <span>Phone</span>
+                        <a href="tel:+971 43371122">(+971) 43371122</a>
                     </div>
 
                     <div class="mb-4 contmob">
                         <span>Email Address</span>
-                        <a href="tel:info@thomasorthodo.com">info@thomasorthodo.com</a>
+                        <a href="tel:info@stocdubai.com">info@stocdubai.com</a>
                     </div>
 
                 </div>

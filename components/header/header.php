@@ -19,7 +19,7 @@
         </div>
 
         <div class="headerright">
-            <div class="d-flex"><a href="#" class="btn ff3">Login</a></div>
+            <div class="d-flex"><a href="#" class="btn">Login</a></div>
 
             <div class="mobbtn">
                 <span></span>
@@ -173,5 +173,5 @@
     </div>
 
 
-    <div class="overlay"></div>
+    <!-- <div class="overlay"></div> -->
 </header>
