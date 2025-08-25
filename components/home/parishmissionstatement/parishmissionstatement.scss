@@ -1,0 +1,38 @@
+@import '../../common/utilities/variable';
+@import '../../common/mixins/mixins';
+
+
+.parishmissionstatement {
+    background-color: #042D29;
+
+    .statementwrapper {
+        max-width: 760px;
+        margin: auto;
+
+        figure {
+            margin-bottom: size(25);
+        }
+
+        h2 {
+            color: #D9C67A;
+            font-size: 14px;
+            font-weight: 500;
+            text-transform: uppercase;
+            margin-bottom: size(55);
+
+            @include max(767.98) {
+                margin-bottom: size(35);
+            }
+        }
+
+        p {
+            font-size: size(34);
+            font-weight: 300;
+            line-height: 1.5;
+
+            @include max(991.98) {
+                font-size: size(26);
+            }
+        }
+    }
+}

@@ -1,0 +1,47 @@
+@import '../../common/utilities/variable';
+@import '../../common/mixins/mixins';
+
+
+.churchfamily {
+    background-color: #F9F7F5;
+
+    .churchfamwrapper {
+        max-width: 965px;
+        margin: auto;
+
+        figure {
+            margin-bottom: size(25);
+        }
+
+        h2 {
+            color: #000;
+            font-size: size(90);
+            font-weight: 300;
+            max-width: 15ch;
+            line-height: 1;
+            margin: auto;
+            margin-bottom: size(60);
+              @include max(1199.98) {
+                font-size: size(50);
+            }
+            @include max(767.98) {
+                margin-bottom: size(35);
+                 font-size: size(32);
+            }
+        }
+        h3{
+            margin-bottom: size(28);
+            font-weight: 500;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        p {
+            font-weight: 300;
+            color: #666B68;
+            line-height: 1.7;
+            font-size: size(16);
+        }
+    }
+}

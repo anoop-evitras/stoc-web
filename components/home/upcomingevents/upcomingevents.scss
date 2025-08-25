@@ -1,0 +1,207 @@
+@import '../../common/utilities/variable';
+@import '../../common/mixins/mixins';
+
+
+.churchupcoming {
+    background-color: #fff;
+
+      .rightdatewrap{
+            width: 50%;
+            display: flex;
+            justify-content: flex-end;
+             @include max(767.98) {
+             width: 100%;
+             justify-content: flex-start;
+             margin-top: 15px;
+            }
+        }
+
+    .left {
+        h2 {
+            font-size: size(55);
+            color: #222;
+            font-weight: 300;
+            line-height: 1;
+            letter-spacing: -1.027px;
+
+            @include max(1599.98) {
+                font-size: size(40);
+            }
+
+              @include max(767.98) {
+                font-size: size(32);
+            }
+        }
+
+        .uptop {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .more-link {
+            filter: brightness(0) saturate(100%) invert(12%) sepia(75%) saturate(2691%) hue-rotate(358deg) brightness(97%) contrast(109%);
+            font-weight: 600;
+        }
+        .leftdate{
+            width: 45%;
+            display: flex;
+            align-items: center;
+             @include max(767.98) {
+              width: 100%;
+            }
+        }
+
+        .eventslist {
+            .eventsbox {
+                display: flex;
+                align-items: center;
+                border-bottom: 1px solid #F2F0EA;
+                padding-bottom: 15px;
+                margin-bottom: 15px;
+                 @include max(767.98) {
+              display: block;
+            }
+
+                .datebx {
+                    width: 65px;
+                    background-color: #F4F4F4;
+                    padding: 10px;
+                    border-radius: 8px;
+                    text-align: center;
+                    margin-right: 15px;
+
+                    .month {
+                        font-size: size(16);
+                        opacity: 0.5;
+                        font-weight: 500;
+                        line-height: 1;
+                    }
+
+                    .numbr {
+                        font-size: size(26);
+                        color: #000;
+                        font-weight: 700;
+                        line-height: 1;
+                    }
+
+                }
+
+                h4 {
+                    font-size: 24px;
+                    color: #000;
+                    font-weight: 600;
+                    margin: 0;
+
+                    @include max(1199.98) {
+                        font-size: size(20);
+                         font-weight: 400;
+                    }
+                }
+
+                .calwrap {
+                    span {
+                        color: #949494;
+                        font-size: 18px;
+                        font-weight: 500;
+
+                        @include max(1199.98) {
+                            font-size: 14px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .right {
+        max-width: 424px;
+        margin-left: auto;
+
+        @include max(991.98) {
+            max-width: 100%;
+            padding-top: 30px;
+        }
+      
+
+        h3 {
+            margin-bottom: 32px;
+            font-size: 55px;
+            font-weight: 300;
+            line-height: 1.3;
+            color: #222;
+
+            @include max(1599.98) {
+                font-size: size(40);
+            }
+             @include max(767.98) {
+                font-size: size(32);
+                    margin-bottom: 20px;
+            }
+        }
+
+        .livewrap {
+            background-color: #f8f7f3;
+            padding: 40px 30px;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+
+            h4 {
+                color: #585858;
+                font-size: size(28);
+                font-weight: 600;
+                margin-bottom: 24px;
+
+                @include max(1199.98) {
+                    font-size: size(20);
+                }
+            }
+
+            span {
+                color: #999;
+                font-size: 14px;
+                font-weight: 600;
+            }
+        }
+
+        .playred {
+            position: absolute;
+            content: '';
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            transition: 0.3s ease-in-out;
+        }
+
+        .img-box {
+            img {
+                width: 100%;
+            }
+        }
+
+        .figureplay {
+            position: relative;
+
+
+            figure {
+                margin-bottom: 0;
+            }
+
+            &:hover {
+                .playred {
+                    transform: translate(-50%, -50%) scale(1.1);
+                }
+            }
+        }
+
+        .borderright {
+            position: absolute;
+            top: 0;
+            right: 0;
+            z-index: -1;
+        }
+
+    }
+}

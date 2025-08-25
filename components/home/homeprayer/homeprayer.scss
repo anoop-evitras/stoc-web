@@ -1,0 +1,156 @@
+@import '../../common/utilities/variable';
+@import '../../common/mixins/mixins';
+
+.homeprayer{
+  h3{
+        max-width: 16ch;
+  }
+}
+
+
+.prayer-boxes {
+  position: relative;
+
+  .img-box {
+    height: 260px;
+    overflow: hidden;
+     @include max(575.98) {
+          height: 200px;
+    }
+
+    img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      transition: 0.8s cubic-bezier(0.5, 0, 0, 1);
+    }
+  }
+
+  .more-link {
+    transition: 0.3s ease-in-out;
+  }
+
+  &:hover {
+    .img-box {
+      img {
+        transform: scale(1.06)
+      }
+
+    }
+
+    .more-link {
+      margin-right: 10px;
+       filter: brightness(0) saturate(100%) invert(12%) sepia(75%) saturate(2691%) hue-rotate(358deg) brightness(97%) contrast(109%);
+     
+    }
+  }
+
+}
+
+.bottombox {
+  padding: 10px 0;
+  background: #fff;
+  h4{
+    color: #000;
+    font-weight: 500;
+    font-size: size(26);
+    margin-bottom:8px;
+  }
+  p {
+    font-size: size(16);
+    font-weight: 300;
+    color: #666B68;
+    line-height: 1.5;
+     display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+
+  }
+  .link{
+    display: inline-flex;
+    align-items: center;
+    span{
+      font-weight: 500;
+      color: #222222;
+      font-size: 14px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-right: 8px;
+    }
+  }
+}
+
+
+.homeiconssec .icon-boxes.visible .img-box img {
+  transform: none;
+}
+
+.prayerssec {
+  position: relative;
+
+  @include max(575.98) {
+    margin: 0 -15px;
+    padding-bottom: 50px;
+  }
+
+  .swiper-button-next:after,
+  .swiper-button-prev:after {
+    font-size: 15px;
+    font-weight: 900;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    top: 170px;
+    color: #001B3B;
+    width: 60px;
+    height: 60px;
+    background: #fff;
+    opacity: 1;
+    border-radius: 50%;
+    box-shadow: 6px 4px 10px #0000001c;
+     @include max(575.98) {
+    top: 00px;
+ }
+  }
+
+  .swiper-button-prev {
+    left: -30px;
+
+  }
+
+  .swiper-button-next {
+    right: -30px;
+  }
+}
+
+.prayer-swiper {
+  width: 100%;
+
+  @include max(575.98) {
+    padding: 0 15px;
+  }
+}
+
+.prayer-nav-btn-wrap {
+  @include max(576) {
+    position: relative;
+    max-width: 30px;
+    margin: 0 auto;
+    top: 40px;
+
+    .prayer-next,
+    .prayer-prev {
+      border: 1px solid #001B3B;
+      border-radius: 50%;
+      height: 36px;
+      width: 36px;
+
+      &::after {
+        font-size: 15px;
+        font-weight: 700;
+      }
+    }
+  }
+}

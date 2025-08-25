@@ -1,0 +1,148 @@
+.homeprayer h3 {
+  max-width: 16ch;
+}
+
+.prayer-boxes {
+  position: relative;
+}
+.prayer-boxes .img-box {
+  height: 260px;
+  overflow: hidden;
+}
+@media screen and (max-width: 575.98px) {
+  .prayer-boxes .img-box {
+    height: 200px;
+  }
+}
+.prayer-boxes .img-box img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -webkit-transition: 0.8s cubic-bezier(0.5, 0, 0, 1);
+  transition: 0.8s cubic-bezier(0.5, 0, 0, 1);
+}
+.prayer-boxes .more-link {
+  -webkit-transition: 0.3s ease-in-out;
+  transition: 0.3s ease-in-out;
+}
+.prayer-boxes:hover .img-box img {
+  -webkit-transform: scale(1.06);
+          transform: scale(1.06);
+}
+.prayer-boxes:hover .more-link {
+  margin-right: 10px;
+  -webkit-filter: brightness(0) saturate(100%) invert(12%) sepia(75%) saturate(2691%) hue-rotate(358deg) brightness(97%) contrast(109%);
+          filter: brightness(0) saturate(100%) invert(12%) sepia(75%) saturate(2691%) hue-rotate(358deg) brightness(97%) contrast(109%);
+}
+
+.bottombox {
+  padding: 10px 0;
+  background: #fff;
+}
+.bottombox h4 {
+  color: #000;
+  font-weight: 500;
+  font-size: 1.625rem;
+  margin-bottom: 8px;
+}
+.bottombox p {
+  font-size: 1rem;
+  font-weight: 300;
+  color: #666B68;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.bottombox .link {
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.bottombox .link span {
+  font-weight: 500;
+  color: #222222;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-right: 8px;
+}
+
+.homeiconssec .icon-boxes.visible .img-box img {
+  -webkit-transform: none;
+          transform: none;
+}
+
+.prayerssec {
+  position: relative;
+}
+@media screen and (max-width: 575.98px) {
+  .prayerssec {
+    margin: 0 -15px;
+    padding-bottom: 50px;
+  }
+}
+.prayerssec .swiper-button-next:after,
+.prayerssec .swiper-button-prev:after {
+  font-size: 15px;
+  font-weight: 900;
+}
+.prayerssec .swiper-button-next,
+.prayerssec .swiper-button-prev {
+  top: 170px;
+  color: #001B3B;
+  width: 60px;
+  height: 60px;
+  background: #fff;
+  opacity: 1;
+  border-radius: 50%;
+  -webkit-box-shadow: 6px 4px 10px rgba(0, 0, 0, 0.1098039216);
+          box-shadow: 6px 4px 10px rgba(0, 0, 0, 0.1098039216);
+}
+@media screen and (max-width: 575.98px) {
+  .prayerssec .swiper-button-next,
+  .prayerssec .swiper-button-prev {
+    top: 0px;
+  }
+}
+.prayerssec .swiper-button-prev {
+  left: -30px;
+}
+.prayerssec .swiper-button-next {
+  right: -30px;
+}
+
+.prayer-swiper {
+  width: 100%;
+}
+@media screen and (max-width: 575.98px) {
+  .prayer-swiper {
+    padding: 0 15px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .prayer-nav-btn-wrap {
+    position: relative;
+    max-width: 30px;
+    margin: 0 auto;
+    top: 40px;
+  }
+  .prayer-nav-btn-wrap .prayer-next,
+  .prayer-nav-btn-wrap .prayer-prev {
+    border: 1px solid #001B3B;
+    border-radius: 50%;
+    height: 36px;
+    width: 36px;
+  }
+  .prayer-nav-btn-wrap .prayer-next::after,
+  .prayer-nav-btn-wrap .prayer-prev::after {
+    font-size: 15px;
+    font-weight: 700;
+  }
+}

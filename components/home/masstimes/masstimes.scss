@@ -1,0 +1,74 @@
+@import '../../common/utilities/variable';
+@import '../../common/mixins/mixins';
+
+
+.masssection{
+    @include max(767.98) {
+        padding-top: 0px;
+     }
+}
+.masswraper{
+   background-color: #F9F7F5;
+   display: flex;
+   flex-wrap: wrap;
+   .massboxes{
+      padding: size(60) size(55);
+      flex: 0 0 33.333%;
+      max-width: 33.33%;
+       @include max(991.98) {
+        flex: 0 0 100%;
+         max-width: 100%;
+          padding: size(30) size(25);
+      }
+      &.active{
+         background-color: #042D29;
+         h2{
+            color: #ffffff;
+         }
+          .timewrap{
+            h3{
+               color: #fff;
+            }
+            p{
+               opacity: 0.6;
+               color: #fff;
+            }
+         }
+      }
+      h2{
+         color:#222222;
+         font-weight: 300;
+         position: relative;
+         margin-bottom: 12px;
+        
+         &::after{
+            position: absolute;
+            content: '';
+            background-color: #D9C67A;
+            height: 4px;
+            width: 52px;
+            left: 0;
+            bottom: -10px;
+         }
+      }
+      .timewrap{
+          padding-top: size(40);
+           @include max(991.98) {
+                   padding-top: size(30);
+            }
+         h3{
+            color: #222222;
+            margin-bottom: size(12);
+            font-size: size(22);
+            font-weight: 400;
+
+         }
+         p{
+            font-size: size(18);
+            font-weight: 300;
+            color: #666B68;
+            margin-bottom: 0;
+         }
+      }
+   }
+}

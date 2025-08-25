@@ -1,0 +1,37 @@
+@import '../../common/utilities/variable';
+@import '../../common/mixins/mixins';
+
+
+.homegallery {
+  background-color: #F9F7F5;
+
+  .gallerywraper {
+    padding-top: size(60);
+    @include max(991.98) {
+        padding-top: size(40);
+    }
+
+    .gal-box {
+      figure {
+        overflow: hidden;
+        @include max(991.98) {
+          max-height: 450px;
+        }
+
+        img {
+          transition: 0.8s cubic-bezier(0.5, 0, 0, 1);
+          height: 100%;
+          width: 100%;
+          object-fit: cover;
+          object-position: center;
+        }
+      }
+
+      &:hover {
+        img {
+          transform: scale(1.05);
+        }
+      }
+    }
+  }
+}

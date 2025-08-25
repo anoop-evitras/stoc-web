@@ -1,0 +1,156 @@
+@import '../../common/utilities/variable';
+@import '../../common/mixins/mixins';
+
+
+
+.sundaysection {
+  @include max(767.98) {
+   padding-top: 20px !important;
+ }
+  h3 {
+    max-width: 17ch;
+
+  }
+}
+
+.sunday-boxes {
+  position: relative;
+
+
+  .img-box {
+    height: 200px;
+    overflow: hidden;
+
+    img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      transition: 0.8s cubic-bezier(0.5, 0, 0, 1);
+    }
+  }
+
+  .more-link {
+    transition: 0.3s ease-in-out;
+  }
+
+  &:hover {
+    .img-box {
+      img {
+        transform: scale(1.06);
+      }
+
+    }
+
+    .more-link {
+      margin-right: 10px;
+      filter: brightness(0) saturate(100%) invert(12%) sepia(75%) saturate(2691%) hue-rotate(358deg) brightness(97%) contrast(109%);
+    }
+  }
+
+  // .sunclassbox {
+  //   background: #fff;
+  //   position: relative;
+  //   padding-right: 40px;
+
+  //   h4 {
+  //     margin: 0;
+  //     font-size: size(22);
+  //     font-weight: 500;
+  //     line-height: 1.2;
+  //     color: #222222;
+  //   }
+  // }
+
+}
+
+
+
+
+.homeiconssec .icon-boxes.visible .img-box img {
+  transform: none;
+}
+
+.swiper-button-next.swiper-button-disabled,
+.swiper-button-prev.swiper-button-disabled {
+  cursor: not-allowed;
+  pointer-events: all;
+
+  @include max(575.98) {
+    opacity: 0.3 !important;
+  }
+
+  &::after {
+    opacity: 0.3;
+
+    @include max(575.98) {
+      opacity: 1;
+    }
+  }
+}
+
+.sundaysec {
+  position: relative;
+
+  @include max(575.98) {
+    margin: 0 -15px;
+    padding-bottom: 50px;
+  }
+
+  .swiper-button-next:after,
+  .swiper-button-prev:after {
+    font-size: 15px;
+    font-weight: 900;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    top: 140px;
+    color: #001B3B;
+    width: 60px;
+    height: 60px;
+    background: #fff;
+    opacity: 1;
+    border-radius: 50%;
+    box-shadow: 6px 4px 10px #0000001c;
+  }
+
+  .swiper-button-prev {
+    left: -30px;
+
+  }
+
+  .swiper-button-next {
+    right: -30px;
+  }
+}
+
+.meet-the-team-swiper {
+  width: 100%;
+
+  @include max(575.98) {
+    padding: 0 15px;
+  }
+}
+
+.meet-team-nav-btn-wrap {
+  @include max(576) {
+    position: relative;
+    max-width: 30px;
+    margin: 0 auto;
+    top: 40px;
+
+    .meet-next,
+    .meet-prev {
+      border: 1px solid #001B3B;
+      border-radius: 50%;
+      height: 36px;
+      width: 36px;
+      top: 0;
+
+      &::after {
+        font-size: 15px;
+        font-weight: 700;
+      }
+    }
+  }
+}

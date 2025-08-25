@@ -1,0 +1,200 @@
+footer {
+  color: #535353;
+}
+@media screen and (max-width: 767.98px) {
+  footer {
+    text-align: center;
+  }
+}
+footer p {
+  font-size: 14px;
+}
+footer .topstrip {
+  padding: 3.75rem 0;
+  border-bottom: 1px solid #DEDEDE;
+  border-top: 1px solid #DEDEDE;
+}
+@media screen and (max-width: 767.98px) {
+  footer .topstrip {
+    padding: 3.125rem 0 1.875rem;
+  }
+}
+footer .footer-logo .titletext {
+  font-size: 1.875rem;
+  font-weight: 500;
+  color: #000;
+}
+footer .footer-logo .contmob span {
+  font-size: 1.125rem;
+  color: rgba(105, 105, 105, 0.5019607843);
+  display: block;
+  font-weight: 500;
+}
+footer .footer-logo .contmob a {
+  color: #000;
+  font-size: 1.375rem;
+  font-weight: 500;
+}
+footer a {
+  -webkit-transition: 0.3s ease-in-out;
+  transition: 0.3s ease-in-out;
+}
+@media screen and (min-width: 1200px) {
+  footer a:hover {
+    color: #6d1404 !important;
+  }
+}
+footer .footer-logo {
+  max-width: 480px;
+}
+@media screen and (max-width: 991.98px) {
+  footer .footer-logo img {
+    max-width: 300px;
+    margin-bottom: 10px;
+  }
+}
+footer .footer-menu-link {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+}
+@media screen and (max-width: 767.98px) {
+  footer .footer-menu-link {
+    display: block;
+  }
+}
+footer .footer-menu-link .box_link {
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 auto;
+          flex: 0 0 auto;
+  padding: 0 15px;
+  max-width: 30%;
+}
+@media screen and (max-width: 991.98px) {
+  footer .footer-menu-link .box_link {
+    padding: 0;
+  }
+}
+@media screen and (max-width: 767.98px) {
+  footer .footer-menu-link .box_link {
+    max-width: 100%;
+    -webkit-box-flex: 0;
+        -ms-flex: 0 0 100%;
+            flex: 0 0 100%;
+    padding: 0;
+  }
+}
+footer .footer-menu-link .box_link .hide {
+  opacity: 0;
+}
+@media screen and (max-width: 767.98px) {
+  footer .footer-menu-link .box_link .hide {
+    display: none;
+  }
+}
+footer .footer-menu-link ul {
+  padding: 0;
+}
+footer .footer-menu-link h6 {
+  font-size: 18px;
+  font-weight: 500;
+  padding: 15px 0;
+  position: relative;
+  color: #000;
+}
+@media screen and (max-width: 767.98px) {
+  footer .footer-menu-link h6 {
+    display: block;
+    margin-bottom: 0;
+    font-size: 18px;
+    text-decoration: underline;
+  }
+}
+footer .footer-menu-link li {
+  margin-bottom: 1rem;
+}
+footer .footer-menu-link li a {
+  color: #888888;
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+footer .social-links {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+@media screen and (max-width: 991.98px) {
+  footer .social-links {
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    padding-top: 0px;
+  }
+}
+footer .social-links path {
+  -webkit-transition: 0.4s ease-in-out;
+  transition: 0.4s ease-in-out;
+}
+footer .social-links a {
+  margin-left: 20px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+@media screen and (max-width: 991.98px) {
+  footer .social-links a:nth-child(1) {
+    margin: 0;
+  }
+}
+footer .social-links a:hover path {
+  fill: #6d1404;
+}
+footer .footer-strip {
+  padding: 1.875rem 0 2.5rem;
+  border-top: 1px solid #DEDEDE;
+}
+@media screen and (max-width: 991.98px) {
+  footer .footer-strip {
+    text-align: center;
+    padding: 1.875rem 0 0.625rem;
+  }
+}
+footer .footer-strip p {
+  font-weight: 400;
+  font-size: 14px;
+  color: #6D7792;
+}
+@media screen and (max-width: 1199.98px) {
+  footer .appst svg {
+    max-width: 130px;
+  }
+}
+footer .bottomstrip {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+@media screen and (max-width: 991.98px) {
+  footer .bottomstrip {
+    display: block;
+    margin: 20px 0;
+  }
+}

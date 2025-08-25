@@ -1,0 +1,207 @@
+.churchupcoming {
+  background-color: #fff;
+}
+.churchupcoming .rightdatewrap {
+  width: 50%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
+}
+@media screen and (max-width: 767.98px) {
+  .churchupcoming .rightdatewrap {
+    width: 100%;
+    -webkit-box-pack: start;
+        -ms-flex-pack: start;
+            justify-content: flex-start;
+    margin-top: 15px;
+  }
+}
+.churchupcoming .left h2 {
+  font-size: 3.4375rem;
+  color: #222;
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -1.027px;
+}
+@media screen and (max-width: 1599.98px) {
+  .churchupcoming .left h2 {
+    font-size: 2.5rem;
+  }
+}
+@media screen and (max-width: 767.98px) {
+  .churchupcoming .left h2 {
+    font-size: 2rem;
+  }
+}
+.churchupcoming .left .uptop {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 30px;
+}
+.churchupcoming .left .more-link {
+  -webkit-filter: brightness(0) saturate(100%) invert(12%) sepia(75%) saturate(2691%) hue-rotate(358deg) brightness(97%) contrast(109%);
+          filter: brightness(0) saturate(100%) invert(12%) sepia(75%) saturate(2691%) hue-rotate(358deg) brightness(97%) contrast(109%);
+  font-weight: 600;
+}
+.churchupcoming .left .leftdate {
+  width: 45%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+@media screen and (max-width: 767.98px) {
+  .churchupcoming .left .leftdate {
+    width: 100%;
+  }
+}
+.churchupcoming .left .eventslist .eventsbox {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  border-bottom: 1px solid #F2F0EA;
+  padding-bottom: 15px;
+  margin-bottom: 15px;
+}
+@media screen and (max-width: 767.98px) {
+  .churchupcoming .left .eventslist .eventsbox {
+    display: block;
+  }
+}
+.churchupcoming .left .eventslist .eventsbox .datebx {
+  width: 65px;
+  background-color: #F4F4F4;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  margin-right: 15px;
+}
+.churchupcoming .left .eventslist .eventsbox .datebx .month {
+  font-size: 1rem;
+  opacity: 0.5;
+  font-weight: 500;
+  line-height: 1;
+}
+.churchupcoming .left .eventslist .eventsbox .datebx .numbr {
+  font-size: 1.625rem;
+  color: #000;
+  font-weight: 700;
+  line-height: 1;
+}
+.churchupcoming .left .eventslist .eventsbox h4 {
+  font-size: 24px;
+  color: #000;
+  font-weight: 600;
+  margin: 0;
+}
+@media screen and (max-width: 1199.98px) {
+  .churchupcoming .left .eventslist .eventsbox h4 {
+    font-size: 1.25rem;
+    font-weight: 400;
+  }
+}
+.churchupcoming .left .eventslist .eventsbox .calwrap span {
+  color: #949494;
+  font-size: 18px;
+  font-weight: 500;
+}
+@media screen and (max-width: 1199.98px) {
+  .churchupcoming .left .eventslist .eventsbox .calwrap span {
+    font-size: 14px;
+  }
+}
+.churchupcoming .right {
+  max-width: 424px;
+  margin-left: auto;
+}
+@media screen and (max-width: 991.98px) {
+  .churchupcoming .right {
+    max-width: 100%;
+    padding-top: 30px;
+  }
+}
+.churchupcoming .right h3 {
+  margin-bottom: 32px;
+  font-size: 55px;
+  font-weight: 300;
+  line-height: 1.3;
+  color: #222;
+}
+@media screen and (max-width: 1599.98px) {
+  .churchupcoming .right h3 {
+    font-size: 2.5rem;
+  }
+}
+@media screen and (max-width: 767.98px) {
+  .churchupcoming .right h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+}
+.churchupcoming .right .livewrap {
+  background-color: #f8f7f3;
+  padding: 40px 30px;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+.churchupcoming .right .livewrap h4 {
+  color: #585858;
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+@media screen and (max-width: 1199.98px) {
+  .churchupcoming .right .livewrap h4 {
+    font-size: 1.25rem;
+  }
+}
+.churchupcoming .right .livewrap span {
+  color: #999;
+  font-size: 14px;
+  font-weight: 600;
+}
+.churchupcoming .right .playred {
+  position: absolute;
+  content: "";
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+  -webkit-transition: 0.3s ease-in-out;
+  transition: 0.3s ease-in-out;
+}
+.churchupcoming .right .img-box img {
+  width: 100%;
+}
+.churchupcoming .right .figureplay {
+  position: relative;
+}
+.churchupcoming .right .figureplay figure {
+  margin-bottom: 0;
+}
+.churchupcoming .right .figureplay:hover .playred {
+  -webkit-transform: translate(-50%, -50%) scale(1.1);
+          transform: translate(-50%, -50%) scale(1.1);
+}
+.churchupcoming .right .borderright {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: -1;
+}
