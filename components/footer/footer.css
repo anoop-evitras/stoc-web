@@ -1,5 +1,6 @@
 footer {
   color: #535353;
+  background-color: #333333;
 }
 @media screen and (max-width: 767.98px) {
   footer {
@@ -24,10 +25,10 @@ footer .footer-logo h6{
   font-weight: 500;
   padding: 15px 0;
   position: relative;
-  color: #000;
+  color: #FFFFFF;
 }
 footer .footer-logo pre {
-  color: #000;
+  color: #a9a9a9;
   font-size: 1rem;
   font-weight: 500;
   line-height: 1.6;
@@ -35,12 +36,12 @@ footer .footer-logo pre {
 }
 footer .footer-logo .contmob span {
   font-size: 1.125rem;
-  color: rgba(105, 105, 105, 0.5019607843);
+  color: #a9a9a9;
   display: block;
   font-weight: 500;
 }
 footer .footer-logo .contmob a {
-  color: #000;
+  color: #a9a9a9;
   font-size: 1.375rem;
   font-weight: 500;
 }
@@ -114,7 +115,7 @@ footer .footer-menu-link h6 {
   font-weight: 500;
   padding: 15px 0;
   position: relative;
-  color: #000;
+  color: #FFFFFF;
 }
 @media screen and (max-width: 767.98px) {
   footer .footer-menu-link h6 {
@@ -166,6 +167,9 @@ footer .social-links a {
   footer .social-links a:nth-child(1) {
     margin: 0;
   }
+}
+footer .social-links a path {
+  fill: #FFFFFF;
 }
 footer .social-links a:hover path {
   fill: #6d1404;

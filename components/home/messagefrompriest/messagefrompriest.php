@@ -12,7 +12,7 @@
         <div class="homeiconssec  row">
             <div class="col-lg-3 col-sm-6 mb-4  ">
                 <div class="icon-boxes anime ">
-                    <figure class="img-box"> <img src="assets/images/church/pastor-1.jpg" alt="images"></figure>
+                    <figure class="img-box"> <img src="assets/images/church/pastor-1.webp" alt="images"></figure>
                     <p>Greetings to you all in the name of our Lord Jesus Christ. Our life in Christ is a precious gift,
                         and God calls us to live in faith. However, life often takes unexpected turns, and despite our
                         best efforts, we face disappointment </p>
@@ -28,7 +28,7 @@
 
              <div class="col-lg-3 col-sm-6 mb-4  ">
                 <div class="icon-boxes  anime">
-                    <figure class="img-box"> <img src="assets/images/church/pastor-2.jpg" alt="images"></figure>
+                    <figure class="img-box"> <img src="assets/images/church/pastor-2.webp" alt="images"></figure>
                     <p>Greetings to you all in the name of our Lord Jesus Christ. Our life in Christ is a precious gift, and God calls us to live in faith. However, life often takes unexpected turns, and despite our best efforts, we face disappointment </p>
                     <div class="namebox pt-1">
                         <figure class="icon-box me-3 mb-0"> <img src="assets/images/church/quote.svg" alt="images"></figure>
@@ -43,7 +43,7 @@
 
              <div class="col-lg-3 col-sm-6 mb-4  ">
                 <div class="icon-boxes  anime">
-                    <figure class="img-box"> <img src="assets/images/church/pastor-3.jpg" alt="images"></figure>
+                    <figure class="img-box"> <img src="assets/images/church/pastor-3.webp" alt="images"></figure>
                     <p>Greetings to you all in the name of our Lord Jesus Christ. Our life in Christ is a precious gift, and God calls us to live in faith. However, life often takes unexpected turns, and despite our best efforts, we face disappointment  </p>
                     <div class="namebox pt-1">
                         <figure class="icon-box me-3 mb-0"> <img src="assets/images/church/quote.svg" alt="images"></figure>
@@ -57,7 +57,7 @@
 
                  <div class="col-lg-3 col-sm-6 mb-4  ">
                 <div class="icon-boxes  anime">
-                    <figure class="img-box"> <img src="assets/images/church/pastor-4.jpeg" alt="images"></figure>
+                    <figure class="img-box"> <img src="assets/images/church/pastor-4.webp" alt="images"></figure>
                     <p>Greetings to you all in the name of our Lord Jesus Christ. Our life in Christ is a precious gift, and God calls us to live in faith. However, life often takes unexpected turns, and despite our best efforts, we face disappointment </p>
                     <div class="namebox pt-1">
                         <figure class="icon-box me-3 mb-0"> <img src="assets/images/church/quote.svg" alt="images"></figure>

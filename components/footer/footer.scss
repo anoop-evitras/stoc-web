@@ -4,6 +4,7 @@
 footer {
 
     color: #535353;
+    background-color: #333333;
       @include max(767.98) {
             text-align: center;
         }
@@ -29,10 +30,10 @@ footer {
             font-weight: 500;
             padding: 15px 0;
             position: relative;
-            color: #000;
+            color: #FFFFFF;
         }
         pre {
-            color: #000;
+            color: #a9a9a9;
             font-size: 1rem;
             font-weight: 500;
             line-height: 1.6;
@@ -41,12 +42,12 @@ footer {
         .contmob{
             span{
                 font-size: size(18);
-                color: #69696980;
+                color: #a9a9a9;
                 display: block;
                 font-weight: 500;
             }
             a{
-                color: #000;
+                color: #a9a9a9;
                  font-size: size(22);
                 font-weight: 500;
             }
@@ -122,7 +123,7 @@ footer {
             font-weight: 500;
             padding: 15px 0;
             position: relative;
-            color:#000;
+            color:#ffffff;
 
             @include max(767.98) {
                 display: block;
@@ -155,6 +156,7 @@ footer {
 
         path {
             transition: 0.4s ease-in-out;
+            fill:#FFFFFF;
         }
 
         a {

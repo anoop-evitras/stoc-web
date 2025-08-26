@@ -7,13 +7,13 @@
   z-index: 1049;
   -webkit-transition: 0.3s ease-in-out;
   transition: 0.3s ease-in-out;
-  background-color: #fff;
+  background-color: #00000069;
 }
 .main-header .container {
   position: relative;
 }
 .main-header .topheadstrip {
-  background-color: #F4F4F4;
+  /* background-color: #F4F4F4; */
 }
 .main-header .headerright {
   position: absolute;
@@ -39,7 +39,7 @@
   width: 28px;
   height: 2px;
   display: block;
-  background-color: #000;
+  background-color: #FFFFFF;
   margin-bottom: 6px;
   border-radius: 2px;
 }
@@ -153,7 +153,7 @@
     -webkit-transition: 0.2s ease-in-out;
     transition: 0.2s ease-in-out;
     border-top: 1px solid rgba(255, 255, 255, 0.5);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+    /* border-bottom: 1px solid rgba(255, 255, 255, 0.5); */
   }
   .main-nav.right > ul > li:last-child {
     padding-right: 0;
@@ -183,8 +183,8 @@
     position: absolute;
     pointer-events: none;
     content: "";
-    border-right: 2px solid #000;
-    border-bottom: 2px solid #000;
+    border-right: 2px solid #FFFFFF;
+    border-bottom: 2px solid #FFFFFF;
     width: 8px;
     height: 8px;
     top: 38%;
@@ -229,7 +229,7 @@
     padding-right: 0;
     text-decoration: none;
     position: relative;
-    color: #000;
+    color: #FFFFFF;
     font-weight: 500;
     font-size: 1rem;
   }
@@ -323,8 +323,8 @@
     position: absolute;
     pointer-events: none;
     content: "";
-    border-right: 2px solid #000;
-    border-bottom: 2px solid #000;
+    border-right: 2px solid #FFFFFF;
+    border-bottom: 2px solid #FFFFFF;
     width: 8px;
     height: 8px;
     top: 17px;

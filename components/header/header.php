@@ -14,7 +14,7 @@
 
         <div class="logo">
             <a href="index.php">
-                <img src="assets/images/church/logonew.png" alt="Logo">
+                <img src="assets/images/church/logo.svg" alt="Logo">
             </a>
         </div>
 

@@ -14,9 +14,9 @@ BUILT TO SERVE
 
                     <div class="swiper-slide">
                         <a href="#" class="sunday-boxes ">
-                            <figure class="img-box"> <img src="assets/images/church/sundaysch1.jpg" alt="images"></figure>
+                            <figure class="img-box"> <img src="assets/images/church/OSSAE.webp" alt="images"></figure>
                            <div class="bottombox">
-                                <h4>Sunday School</h4>
+                                <h4>OSSAE</h4>
                                 <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.  </p>
                                 <span class="more-link">
                                     <div class="link"><span>View More </span><img
@@ -28,7 +28,7 @@ BUILT TO SERVE
 
                     <div class="swiper-slide">
                         <a href="#" class="sunday-boxes ">
-                            <figure class="img-box"> <img src="assets/images/church/sundaysch2.jpg" alt="images"></figure>
+                            <figure class="img-box"> <img src="assets/images/church/OCYMO.webp" alt="images"></figure>
                             <div class="bottombox">
                                 <h4>OCYM</h4>
                                 <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.  </p>
@@ -42,9 +42,9 @@ BUILT TO SERVE
 
                     <div class="swiper-slide">
                         <a href="#" class="sunday-boxes ">
-                            <figure class="img-box"> <img src="assets/images/church/sundaysch3.jpg" alt="images"></figure>
+                            <figure class="img-box"> <img src="assets/images/church/OSCMMS.webp" alt="images"></figure>
                             <div class="bottombox">
-                                <h4>Martha Mariam Samajam</h4>
+                                <h4>OSCMMS</h4>
                                 <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.  </p>
                                 <span class="more-link">
                                     <div class="link"><span>View More </span><img
@@ -56,9 +56,9 @@ BUILT TO SERVE
 
                     <div class="swiper-slide">
                         <a href="#" class="sunday-boxes ">
-                            <figure class="img-box"> <img src="assets/images/church/sundaysch4.jpg" alt="images"></figure>
+                            <figure class="img-box"> <img src="assets/images/church/MGOCSM.webp" alt="images"></figure>
                             <div class="bottombox">
-                                <h4>Prayer Requests</h4>
+                                <h4>MGOCSM</h4>
                                 <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.  </p>
                                 <span class="more-link">
                                     <div class="link"><span>View More </span><img
@@ -71,9 +71,9 @@ BUILT TO SERVE
 
                     <div class="swiper-slide">
                         <a href="#" class="sunday-boxes ">
-                            <figure class="img-box"> <img src="assets/images/church/sundaysch1.jpg" alt="images"></figure>
+                            <figure class="img-box"> <img src="assets/images/church/DOD.webp" alt="images"></figure>
                             <div class="bottombox">
-                                <h4>Prayer Requests</h4>
+                                <h4>DOD</h4>
                                 <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.  </p>
                                 <span class="more-link">
                                     <div class="link"><span>View More </span><img

@@ -9,7 +9,7 @@
     top: 0;
     z-index: 1049;
     transition: 0.3s ease-in-out;
-    background-color: #fff;
+    background-color: #00000069;
 
     .container {
         position: relative;
@@ -25,7 +25,7 @@
     }
 
     .topheadstrip{
-        background-color: #F4F4F4;
+        /* background-color: #F4F4F4; */
     }
 
     .headerright{
@@ -44,7 +44,7 @@
                 width: 28px;
                 height: 2px;
                 display: block;
-                background-color: #000;
+                background-color: #FFFFFF;
                 margin-bottom: 6px;
                 border-radius: 2px;
                 &:nth-child(3){
@@ -192,7 +192,7 @@
         opacity: 0;
         transition: 0.2s ease-in-out;
         border-top: 1px solid rgba(255, 255, 255, 0.5);
-        border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+        /* border-bottom: 1px solid rgba(255, 255, 255, 0.5); */
 
 
 
@@ -232,8 +232,8 @@
                         position: absolute;
                         pointer-events: none;
                         content: '';
-                        border-right: 2px solid #000;
-                          border-bottom: 2px solid #000;
+                        border-right: 2px solid #FFF;
+                          border-bottom: 2px solid #FFF;
                                width: 8px;
                             height: 8px;
                                    top: 38%;
@@ -248,7 +248,7 @@
                         padding: 0;
                         width: 250px;
                         padding: 25px;
-                        background: #042D29;
+                        background: #FFFFFF;
                         border-radius: 8px;
                         display: none;
                     li{
@@ -286,7 +286,7 @@
                     padding-right: 0;
                     text-decoration: none;
                     position: relative;
-                    color: #000;
+                    color: #FFFFFF;
                     font-weight: 500;
                     font-size: size(16);  
                   
@@ -394,8 +394,8 @@
                         position: absolute;
                         pointer-events: none;
                         content: '';
-                        border-right: 2px solid #000;
-                          border-bottom: 2px solid #000;
+                        border-right: 2px solid #FFFFFF;
+                          border-bottom: 2px solid #FFFFFF;
                                width: 8px;
                             height: 8px;
                                    top: 17px;
